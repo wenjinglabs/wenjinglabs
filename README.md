@@ -64,7 +64,7 @@ wenjinglabs@github:~$ neofetch --profile
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=wenjinglabs&bg_color=0d1117&color=c9d1d9&line=39d353&point=58a6ff&area=true&area_color=238636&hide_border=true&radius=4" alt="Activity Graph" width="98%" />
+  <img src="https://streak-stats.demolab.com?user=wenjinglabs&theme=github-dark-blue&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=58a6ff&stroke=238636" alt="GitHub Streak" />
 </p>
 
 ---
