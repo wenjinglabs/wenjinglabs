@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260" fill="none">
+  <rect x="1" y="1" width="848" height="258" rx="10" fill="#080c12" stroke="#1e293b" stroke-width="1"/>
+  <!-- Window Title Bar -->
+  <path d="M 1 11 Q 1 1 11 1 L 839 1 Q 849 1 849 11 L 849 34 L 1 34 Z" fill="#0f172a"/>
+  <line x1="1" y1="34" x2="849" y2="34" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="425" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#94a3b8">wenjinglabs@core: ~ — zsh</text>
+
+  <!-- Terminal Content -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <text x="26" y="64">
+      <tspan fill="#39d353">wenjinglabs@core</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#64748b">$ </tspan><tspan fill="#e2e8f0">neofetch --compact</tspan>
+    </text>
+
+    <!-- ASCII Emblem -->
+    <g fill="#00f5d4" font-size="13" opacity="0.9">
+      <text x="36" y="96">   ██╗    ██╗██╗</text>
+      <text x="36" y="114">   ██║    ██║██║</text>
+      <text x="36" y="132">   ██║ █╗ ██║██║</text>
+      <text x="36" y="150">   ██║███╗██║██║</text>
+      <text x="36" y="168">   ╚███╔███╔╝███████╗</text>
+      <text x="36" y="186">    ╚══╝╚══╝ ╚══════╝</text>
+    </g>
+
+    <!-- Spec List -->
+    <text x="265" y="96"><tspan fill="#39d353" font-weight="bold">USER</tspan><tspan fill="#475569">       :: </tspan><tspan fill="#e2e8f0">wenjinglabs</tspan></text>
+    <text x="265" y="118"><tspan fill="#39d353" font-weight="bold">FOCUS</tspan><tspan fill="#475569">      :: </tspan><tspan fill="#e2e8f0">Android · Compose Multiplatform · M3E UI · Web</tspan></text>
+    <text x="265" y="140"><tspan fill="#39d353" font-weight="bold">LANGUAGES</tspan><tspan fill="#475569">  :: </tspan><tspan fill="#38bdf8">Kotlin · TypeScript · Java · Rust</tspan></text>
+    <text x="265" y="162"><tspan fill="#39d353" font-weight="bold">STACK</tspan><tspan fill="#475569">      :: </tspan><tspan fill="#e2e8f0">Compose · React · Web Components · Next.js · CF Workers</tspan></text>
+    <text x="265" y="184"><tspan fill="#39d353" font-weight="bold">MODULES</tspan><tspan fill="#475569">    :: </tspan><tspan fill="#00f5d4">ComposeGlass · m3e · pishi · mc-launcher-core</tspan></text>
+
+    <!-- Color Palette Dots -->
+    <rect x="265" y="200" width="22" height="10" rx="2" fill="#0d1117" stroke="#334155"/>
+    <rect x="293" y="200" width="22" height="10" rx="2" fill="#39d353"/>
+    <rect x="321" y="200" width="22" height="10" rx="2" fill="#00f5d4"/>
+    <rect x="349" y="200" width="22" height="10" rx="2" fill="#38bdf8"/>
+    <rect x="377" y="200" width="22" height="10" rx="2" fill="#818cf8"/>
+    <rect x="405" y="200" width="22" height="10" rx="2" fill="#f472b6"/>
+
+    <!-- Active Prompt -->
+    <text x="26" y="238">
+      <tspan fill="#39d353">wenjinglabs@core</tspan><tspan fill="#64748b">:</tspan><tspan fill="#38bdf8">~</tspan><tspan fill="#64748b">$ </tspan><tspan fill="#94a3b8">ready</tspan>
+    </text>
+    <rect x="234" y="225" width="9" height="16" fill="#39d353">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
