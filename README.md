@@ -1,15 +1,15 @@
-# wenjinglabs
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/island-night.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/island-day.webp">
+    <img src="./assets/island-day.webp" width="100%" alt="wenjinglabs — a lighthouse on a floating island of sea glass">
+  </picture>
+</p>
 
-Android / Compose Multiplatform / UI systems / Web tooling.
+I build Android tools for Minecraft: Java Edition.
 
-## Projects
+## [opencore](https://github.com/wenjinglabs/opencore)
 
-- [**ComposeGlass**](https://github.com/wenjinglabs/ComposeGlass) — Sea glass material & M3E components for Compose Multiplatform (`Kotlin`, `Apache-2.0`)
-- [**cf-server-monitor-theme-shadcn**](https://github.com/wenjinglabs/cf-server-monitor-theme-shadcn) — React + shadcn/ui theme for CF-Server-Monitor (`TypeScript`, `MIT`)
-- [**m3e**](https://github.com/wenjinglabs/m3e) — Material 3 Expressive 55+ Web Components with Chinese docs (`TypeScript`, `MIT`)
-- [**mc-launcher-core**](https://github.com/wenjinglabs/mc-launcher-core) — Reusable Minecraft: Java Edition launcher core library for Android (`Kotlin`, `GPL-3.0`)
-- [**pishi**](https://github.com/wenjinglabs/pishi) — Android method-level hotfix framework modernized for AGP 8+ (`Java`, `Apache-2.0`)
+A **Rust** launcher core with a **Kotlin** API for downloading game files, installing mod loaders and managing Java runtimes.
 
-## Stack
-
-Kotlin · Compose Multiplatform · Android · Java · TypeScript · React · Next.js · Web Components · Rust · Cloudflare Workers
+[Sample](https://github.com/wenjinglabs/opencore/tree/main/sample) · [Docs](https://github.com/wenjinglabs/opencore/blob/main/README.en.md) · [中文](https://github.com/wenjinglabs/opencore/blob/main/README.md) · `Apache-2.0`
