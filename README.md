@@ -1,5 +1,8 @@
 <p>
-  <img src="./assets/namespace.svg" width="100%" alt="namespace wenjinglabs {">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/namespace-ice.webp">
+    <img src="./assets/namespace-loop.svg" width="100%" alt="namespace wenjinglabs {">
+  </picture>
 </p>
 
 I build Minecraft launcher tools and work on ARM64 binary translation.
