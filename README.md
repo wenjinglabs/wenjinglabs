@@ -1,9 +1,5 @@
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/island-night.webp">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/island-day.webp">
-    <img src="./assets/island-day.webp" width="100%" alt="wenjinglabs — a lighthouse on a floating island of sea glass">
-  </picture>
+  <img src="./assets/namespace.svg" width="100%" alt="namespace wenjinglabs {">
 </p>
 
 I build Minecraft launcher tools and work on ARM64 binary translation.
