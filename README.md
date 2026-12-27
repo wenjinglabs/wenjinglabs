@@ -18,3 +18,9 @@ A **Rust** launcher core for Minecraft: Java Edition on Android. Its **Kotlin** 
 A **C++20** dynamic translator that runs a subset of ARM64 code on x86-64. Includes an Android Native Bridge plugin and Windows command-line tools.
 
 [Releases](https://github.com/wenjinglabs/openbridge/releases) · [Build](https://github.com/wenjinglabs/openbridge/blob/main/docs/BUILD.md) · [Design](https://github.com/wenjinglabs/openbridge/blob/main/docs/ARCHITECTURE.md) · `Apache-2.0`
+
+## Acknowledgements
+
+Thank you to Cloudflare, Inc. for the credits I received through [Cloudflare for Startups](https://www.cloudflare.com/startups/). I use Cloudflare to protect my web tools.
+
+<a href="https://www.cloudflare.com/startups/"><img src="./assets/cloudflare-web-badge.png" width="160" alt="My web tools are protected by Cloudflare"></a>
