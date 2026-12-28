@@ -5,13 +5,7 @@
   </picture>
 </p>
 
-I build Minecraft launcher tools and work on ARM64 binary translation.
-
-## [opencore](https://github.com/wenjinglabs/opencore)
-
-A **Rust** launcher core for Minecraft: Java Edition on Android. Its **Kotlin** API handles game downloads, mod loaders and Java runtimes.
-
-[Sample](https://github.com/wenjinglabs/opencore/tree/main/sample) · [Docs](https://github.com/wenjinglabs/opencore/blob/main/README.en.md) · [中文](https://github.com/wenjinglabs/opencore/blob/main/README.md) · `Apache-2.0`
+I work on ARM64 binary translation.
 
 ## [openbridge](https://github.com/wenjinglabs/openbridge)
 
